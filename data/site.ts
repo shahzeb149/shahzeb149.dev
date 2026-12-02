@@ -3,9 +3,10 @@ export const site = {
   handle: "shahzeb149",
   role: "Full-stack and AI backend developer",
   url: "https://shahzeb149.dev",
-  email: "muhammadshahzeb149@gmail.com", // swap for hello@shahzeb149.dev once Zoho is set up
-  cal: process.env.NEXT_PUBLIC_CAL_LINK ?? "shahzeb149/intro", // your Cal.com username/event slug
-  formspree: "https://formspree.io/f/YOUR_ID", // your Formspree endpoint
+  email:
+    process.env.NEXT_PUBLIC_CONTACT_EMAIL, // swap for hello@shahzeb149.dev once Zoho is set up
+  cal: process.env.NEXT_PUBLIC_CAL_LINK, // your Cal.com username/event slug
+  
   links: {
     LinkedIn: "https://www.linkedin.com/in/shahzeb149",
     GitHub: "https://github.com/shahzeb149", // verify this URL
