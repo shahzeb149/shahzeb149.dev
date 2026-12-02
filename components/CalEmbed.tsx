@@ -3,7 +3,7 @@ import Cal, { getCalApi } from "@calcom/embed-react";
 import { useEffect } from "react";
 import { site } from "@/data/site";
 
-const calLink: string = site.cal ?? "shahzeb149/intro";
+const calLink: string = site.cal || "shahzeb149"; 
 
 export default function CalEmbed() {
   useEffect(() => {
