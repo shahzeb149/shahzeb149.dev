@@ -4,7 +4,7 @@ export const site = {
   role: "Full-stack and AI backend developer",
   url: "https://shahzeb149.dev",
   email: "muhammadshahzeb149@gmail.com", // swap for hello@shahzeb149.dev once Zoho is set up
-  cal: "shahzeb149/intro", // your Cal.com username/event slug
+  cal: process.env.NEXT_PUBLIC_CAL_LINK ?? "shahzeb149/intro", // your Cal.com username/event slug
   formspree: "https://formspree.io/f/YOUR_ID", // your Formspree endpoint
   links: {
     LinkedIn: "https://www.linkedin.com/in/shahzeb149",
